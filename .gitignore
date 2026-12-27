@@ -1,0 +1,13 @@
+.env
+.venv/
+node_modules/
+dist/
+*.db*
+*.sqlite*
+database/storage/*
+!database/storage/.gitkeep
+__pycache__/
+.pytest_cache/
+*.log
+*.key
+.vscode/

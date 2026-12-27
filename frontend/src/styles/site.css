@@ -1,0 +1,263 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  --ink: #203f33;
+  --rust: #994026;
+  --paper: #fcf7eb;
+  --line: #cebea4;
+  --card: #fffdf5;
+  font:
+    112.5%/1.55 "Segoe UI",
+    sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+.large {
+  font-size: 145%;
+}
+.contrast {
+  --ink: #082215;
+  --rust: #722100;
+  --line: #283924;
+  --paper: #fffcee;
+}
+body,
+h1,
+h2,
+h3,
+dl {
+  margin: 0;
+}
+body {
+  overflow-wrap: anywhere;
+}
+.bar,
+nav,
+main {
+  width: min(1120px, 92%);
+  margin: auto;
+}
+.bar,
+nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+header {
+  background: var(--card);
+}
+.bar {
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--line);
+}
+button,
+input,
+select {
+  background: var(--card);
+  border: 1.5px solid var(--ink);
+  border-radius: 9px;
+  color: inherit;
+  min-height: 48px;
+  font: inherit;
+  padding: 0.55rem 1rem;
+  max-width: 100%;
+}
+button {
+  font-weight: 650;
+  cursor: pointer;
+  margin: 0.25rem 0.5rem 0.25rem 0;
+}
+.primary,
+button[aria-pressed="true"] {
+  color: var(--card);
+  background: var(--ink);
+}
+header button {
+  border: none;
+  margin: 0;
+  padding: 0.4rem 0.7rem;
+  font-size: 0.93rem;
+}
+button:hover,
+button[aria-current] {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  color: var(--rust);
+}
+.primary:hover,
+button[aria-pressed="true"]:hover {
+  background: var(--rust);
+  color: var(--card);
+}
+.brand {
+  margin-right: auto;
+  padding-left: 0;
+  font: bold 1.25rem Georgia;
+}
+.brand span {
+  display: inline-block;
+  padding: 0.3rem 0.55rem;
+  border-radius: 50% 50% 50% 12%;
+  background: var(--ink);
+  color: var(--paper);
+}
+.notice {
+  background: #efe2c9;
+  text-align: center;
+  padding: 0.45rem;
+  font-size: 0.9rem;
+  color: #613d28;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 1.18fr 1fr;
+  align-items: center;
+  gap: 4%;
+  padding: 3rem 0;
+}
+img,
+video {
+  max-width: 100%;
+  display: block;
+}
+video {
+  width: 320px;
+  height: auto;
+}
+h1,
+h2 {
+  font-family: Georgia, serif;
+  line-height: 1.15;
+}
+h1 {
+  font-size: 2.35rem;
+  margin: 0.6rem 0 1.1rem;
+}
+.hero h1 {
+  font-size: clamp(2.6rem, 5.6vw, 4.6rem);
+  letter-spacing: -0.035em;
+  line-height: 1.06;
+}
+:lang(ta) h1 {
+  font-size: 2rem;
+  line-height: 1.5;
+}
+h2 {
+  font-size: 1.75rem;
+  margin: 1.4rem 0 0.9rem;
+}
+small,
+em,
+[role="alert"] {
+  color: var(--rust);
+}
+small {
+  font-weight: 750;
+  letter-spacing: 0.13em;
+}
+.hero p {
+  max-width: 29rem;
+  font-size: 1.15rem;
+  margin-bottom: 1.5rem;
+}
+.steps {
+  border-top: 1px solid var(--line);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+article,
+form,
+.inner section {
+  background: var(--card);
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  margin-bottom: 1rem;
+}
+.inner {
+  max-width: 740px;
+  padding-top: 1.6rem;
+}
+main {
+  padding-bottom: 4rem;
+}
+main:focus {
+  outline: none;
+}
+label,
+input,
+select {
+  display: block;
+  width: 100%;
+  margin: 0.45rem 0 1rem;
+}
+input[type="checkbox"] {
+  display: inline-block;
+  width: 26px;
+  height: 26px;
+  min-height: 0;
+  vertical-align: middle;
+  margin: 0.4rem 0.8rem 0.4rem 0;
+  accent-color: var(--ink);
+}
+fieldset {
+  border: 1px solid var(--line);
+  min-width: 0;
+}
+dl > div {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--line);
+  padding: 0.7rem 0;
+}
+dd {
+  font-weight: bold;
+  margin: 0;
+}
+dl {
+  margin-bottom: 1rem;
+}
+.skip {
+  position: absolute;
+  left: -9999px;
+  background: var(--card);
+  padding: 1rem;
+}
+.skip:focus {
+  left: 0;
+}
+:focus-visible {
+  outline: 4px solid var(--rust);
+  outline-offset: 3px;
+}
+@media (max-width: 760px) {
+  .hero,
+  .grid {
+    display: block;
+  }
+  .hero {
+    padding: 1.5rem 0;
+  }
+  .hero img {
+    width: 65%;
+    margin: 1rem auto 0;
+  }
+  .brand {
+    width: 100%;
+    text-align: left;
+  }
+  header button {
+    padding: 0.35rem;
+    font-size: 0.86rem;
+  }
+  .inner section,
+  form {
+    padding: 0.8rem;
+  }
+}
+.inner .idcard{border-top:8px solid var(--rust);border-bottom:8px solid var(--ink)}.idcard h2{margin-top:0}.idcard dd{font-size:1.12rem}.grid button{min-height:72px;margin-bottom:1rem}a{color:var(--ink)}

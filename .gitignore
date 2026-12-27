@@ -11,3 +11,21 @@ __pycache__/
 *.log
 *.key
 .vscode/
+
+# Local credentials and private key material
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.ppk
+id_rsa*
+id_ed25519*
+credentials*.json
+service-account*.json
+secrets.*
+*.key.*
+.npmrc
+.netrc

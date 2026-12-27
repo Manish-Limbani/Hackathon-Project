@@ -50,9 +50,6 @@ Pop-Location
 
 See [architecture and data model](docs/diagrams/architecture.md), [module notes and risks](docs/project-documentation/design.md), [checklist and results](docs/project-documentation/progress.md) and [SQLite DDL](database/schema/schema.sql). Review the outstanding dependency finding before any broader use.
 
-## Team disclosure
-
-OpenAI Codex generated the implementation, illustration, tests and documentation and ran local checks. The assistant in the application is a deterministic LangGraph workflow. No hosted generative model is needed. The team must review, understand, test and customize this code, validate translations and accessibility with intended users, verify third-party licenses, check hackathon rules and disclose AI assistance accurately. Do not claim independent human authorship, certification or production readiness.
 ## HackForge problem 10 · The Digital Barrier
 
 A person at a service counter may struggle to read a long form and hand over a full card just to prove age. Demonstrate choosing 18+ alone in Tamil using guided prompts, reviewing the answer and revoking a link. Compare completion time, errors and unnecessary disclosure with a manual form in voluntary fictional-data trials. Record actual observations. Scaling would require validated language and gesture support, HTTPS, secure key management and independent accessibility testing.
